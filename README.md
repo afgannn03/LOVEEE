@@ -6,11 +6,11 @@ I hope my lover likes this
 
 **Flowers for lovers**
 
-Instagram : https://instagram.com/himang_dg
+Instagram : https://instagram.com/aaffgannn
 
-Profile : https://s.id/himang
+Profile : https://s.id/
 
-Blog : https://www.himang.my.id/
+Blog : 
 
 
 
